@@ -1,0 +1,34 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Image Cycle Example</title>
+
+    <script type="text/javascript">
+        var images = new Array(
+            "picture1.jpg",
+            "picture2.jpg",
+            "picture3.jpg"
+        );
+
+        var index = 0;
+
+        function cycleImage() {
+            index = (index + 1) % images.length;
+            document.getElementById("cyclePic").src = images[index];
+        }
+    </script>
+</head>
+
+<body>
+    <h2>Move the Mouse Over the Image</h2>
+
+    <img src="picture1.jpg"
+         id="cyclePic"
+         alt="Cycling Image"
+         onmouseover="cycleImage()"
+         onmouseout="cycleImage()"
+         width="300"
+         height="200">
+</body>
+</html>

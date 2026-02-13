@@ -1,0 +1,9 @@
+<!DOCTYPE html>
+<html>
+	<head>
+		<title>Pookie</title>
+	</head>
+	<body>
+		<button onclick="alert('Its not gay')">Click me!</button>
+	</body>
+</html>
